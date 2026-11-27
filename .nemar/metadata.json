@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Esposito, Gianluca": {
+      "orcid": "0000-0002-9442-0254",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Azhari, Atiqah": {
+      "orcid": "0000-0002-8809-5635",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21979/n9/pfhb88",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2020.10.30.361592",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001032",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001032",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Parenting stress is associated with greater stimulus-oriented brain synchrony in father-child dyads",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "75.53 MB (116 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset recorded from father-child dyads. It was collected to examine how parenting stress relates to stimulus-oriented inter-brain synchrony while the dyads co-viewed animation video stimuli. The data were prepared for open release on NEMAR from the original NTU Data Repository deposit.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "inter-brain synchrony"
+    },
+    {
+      "term": "parenting stress"
+    },
+    {
+      "term": "father-child dyads"
+    },
+    {
+      "term": "Near-Infrared Spectroscopy"
+    }
+  ],
+  "source_hash": "936b1505ccec546bac74d9f666659357089a733cd58cef65e7a9d8072d1b0db6"
+}
