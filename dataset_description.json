@@ -1,0 +1,25 @@
+{
+  "Name": "Parenting stress is associated with greater stimulus-oriented brain synchrony in father-child dyads",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Esposito, Gianluca",
+    "Azhari, Atiqah"
+  ],
+  "EthicsApprovals": [
+    "All procedures were abided by relevant guidelines and were approved by the Institutional Review Board of Nanyang Technological University (IRB NTU-IRB-2018-06-016). (exa_primary:https://doi.org/10.1101/2020.10.30.361592)"
+  ],
+  "ReferencesAndLinks": [
+    "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/PFHB88",
+    "https://doi.org/10.1101/2020.10.30.361592"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/PFHB88",
+      "DOI": "doi:10.21979/n9/pfhb88"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
