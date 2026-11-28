@@ -1,2 +1,6 @@
+1.0.1 2026-11-28
+  - README: measured overlap with nm000887 documented (107 of 115 recordings); pair list added as code/shared_recordings_nm000887.tsv. No data file changed.
+  - README: 50 groups of identical recordings documented; list added as code/identical_recordings.tsv. No data file changed.
+  - README: missing values (NaN) described. No data file changed.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-NC-4.0, verified ethics, privacy-sanitized).
