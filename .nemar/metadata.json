@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parenting stress is associated with greater stimulus-oriented brain synchrony in father-child dyads",
-  "description": "A BIDS-formatted fNIRS dataset of father-child dyads recorded while they co-viewed animation video stimuli. It was collected to examine how parenting stress relates to stimulus-oriented inter-brain synchrony. The release comes from the NTU research data repository (DR-NTU) and includes 115 fNIRS recordings. Some recordings are identical, and some contain missing values.",
+  "description": "This fNIRS hyperscanning dataset records brain activity from father-child dyads, with the aim of relating parenting stress to stimulus-oriented inter-brain synchrony. It was collected during co-viewing of animation video stimuli. The BIDS-formatted release contains 115 fNIRS recordings in SNIRF format, converted from the original DR-NTU data deposit.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,9 @@
       "term": "father-child dyads"
     },
     {
-      "term": "naturalistic stimuli"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -84,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "67d8c45a567bc5f7af50679593abda3f1a664aac79a09cadd4c6c6a2b2d621c3"
+  "source_hash": "1a0c1f3d9354dec9a3dccdc8b467b4b7df1ed15af64ad89be3a1e5f1dab15e4d"
 }
