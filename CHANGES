@@ -1,3 +1,6 @@
+1.0.2 2026-11-28
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.1 2026-11-28
   - README: measured overlap with nm000887 documented (107 of 115 recordings); pair list added as code/shared_recordings_nm000887.tsv. No data file changed.
   - README: 50 groups of identical recordings documented; list added as code/identical_recordings.tsv. No data file changed.
