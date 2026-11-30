@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Authors": [
     "Esposito, Gianluca",
     "Azhari, Atiqah"
@@ -18,7 +18,8 @@
   "SourceDatasets": [
     {
       "URL": "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/PFHB88",
-      "DOI": "doi:10.21979/n9/pfhb88"
+      "DOI": "doi:10.21979/n9/pfhb88",
+      "Version": "1.3"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."

@@ -1,3 +1,9 @@
+1.0.3 2026-11-30
+  - README: overview added (father-child dyads, co-viewing of animation clips, how the released fNIRS archives relate to the recordings of this copy, linked author study); the overlap and missing-value disclosures are kept.
+  - SourceDatasets pinned to DR-NTU version 1.3.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
