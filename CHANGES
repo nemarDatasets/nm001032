@@ -1,3 +1,10 @@
+1.0.4 2026-12-01
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-30
   - README: overview added (father-child dyads, co-viewing of animation clips, how the released fNIRS archives relate to the recordings of this copy, linked author study); the overlap and missing-value disclosures are kept.
   - SourceDatasets pinned to DR-NTU version 1.3.
