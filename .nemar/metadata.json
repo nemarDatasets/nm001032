@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parenting stress is associated with greater stimulus-oriented brain synchrony in father-child dyads",
-  "description": "This fNIRS hyperscanning dataset contains prefrontal recordings from 29 father-child dyads who co-viewed three one-minute animation clips. It was collected to examine how fathers' parenting stress, measured with the Parenting Stress Index-Short Form, relates to stimulus-oriented inter-brain synchrony. The BIDS conversion contains 115 SNIRF recordings of continuous-wave amplitude data. Of these, 50 groups (100 files) hold identical data values under different run labels (they were not removed), and 15 recordings contain NaN values (whole or partial channels, up to 55% of values), which are kept as NaN. 107 of the 115 recordings share data values with recordings in the separate DR-NTU record 10.21979/N9/35DNCW (NEMAR nm000887).",
-  "methods_description": "Each father and child wore a NIRSport (NIRx) system with a 20-channel prefrontal montage (8 sources, 7 detectors; 760 and 850 nm; 7.81 Hz). They watched three 1-min animation excerpts (Brave, Peppa Pig, The Incredibles) in pseudo-random order, with a 5-s fixation cross before the first clip and 10-s fixation crosses between clips. Fathers' parenting stress was assessed with the Parenting Stress Index-Short Form.",
+  "description": "A BIDS-formatted fNIRS hyperscanning dataset of 29 father-child dyads who co-viewed three one-minute animation excerpts (Brave, Peppa Pig, The Incredibles) while wearing prefrontal NIRSport montages. Fathers' parenting stress was assessed with the Parenting Stress Index-Short Form to examine its relation to stimulus-oriented inter-brain synchrony. The release contains 115 raw continuous-wave SNIRF recordings (40 channels, 7.8125 Hz) converted signal-identically from the DR-NTU source deposit.",
+  "methods_description": "Fathers and their young children watched three 1-min animation clips in pseudo-random order, with a 5-s fixation cross before the first clip and 10-s fixation crosses between clips. Both wore a NIRx NIRSport (20-channel prefrontal montage, 8 sources, 7 detectors; 760 and 850 nm; 7.81 Hz). Parenting stress was measured with the Parenting Stress Index-Short Form.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,25 +32,16 @@
       "term": "hyperscanning"
     },
     {
-      "term": "inter-brain synchrony"
-    },
-    {
       "term": "parenting stress"
     },
     {
       "term": "father-child dyads"
     },
     {
-      "term": "naturalistic stimuli"
+      "term": "inter-brain synchrony"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "parent-child interaction"
-    },
-    {
-      "term": "animation video co-viewing"
+      "term": "naturalistic viewing"
     }
   ],
   "related_identifiers": [
@@ -94,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0007df131982bb51da2ac909e1537afd5871425275236a32580be9704bf96651"
+  "source_hash": "7a6eb16b0ac0fa6f7c8e4818eb29d5f02aa139f8b0bf814df72fbcc09034cee7"
 }
