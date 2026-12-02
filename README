@@ -10,7 +10,7 @@ Esposito, Gianluca, Azhari, Atiqah. "Parenting stress is associated with greater
 ## Source & Attribution
 
 - **Source URL:** https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/PFHB88
-- **Source DOI:** 10.21979/n9/pfhb88
+- **Source DOI:** 10.21979/N9/PFHB88 (version 1.3)
 - **License:** CC-BY-NC-4.0
 
 ## Ethics Approval
@@ -28,15 +28,21 @@ Esposito, Gianluca, Azhari, Atiqah. "Parenting stress is associated with greater
 ## Overview
 
 - Study (DR-NTU description; Azhari et al., bioRxiv doi:10.1101/2020.10.30.361592, the linked author study): 29 father-child dyads (11 girls, 18 boys; fathers' mean age 38.1 years, children's 42.2 months) watched three 1-min excerpts of animation shows together (Brave, Peppa Pig, The Incredibles) in pseudo-random order, with a 5-s fixation cross before the first clip and 10-s fixation crosses between clips, while both wore a NIRSport (NIRx; 20-channel prefrontal montage, 8 sources, 7 detectors; 760 and 850 nm; 7.81 Hz). Fathers' parenting stress was measured with the Parenting Stress Index-Short Form.
-- Source release: DR-NTU (Data) doi:10.21979/N9/PFHB88, version 1.3 (2020-06-01), CC BY-NC 4.0: one archive per dyad (FCS01V.zip to FCS29V.zip; each holds a folder per dyad member, for example FCS01CV for the child, with the NIRx raw set and a Homer .nirs copy of the recording), plus 4 tables, 3 animation videos, an R script and a text file.
-- This copy: 29 BIDS subjects, one per dyad archive, and 115 recordings (sub-<NN>/nirs/sub-<NN>_task-nirs_run-<NN>_nirs.snirf; 4 per dyad, 3 for one dyad), raw CW amplitude, 40 channels (20 channels x 2 wavelengths), 7.8125 Hz. The runs are the recordings found in the dyad's archive; the file-level mapping from runs to the archive's member folders and formats is not recorded in this copy. That each member's recording is in the archive both as a NIRx raw set and as a Homer .nirs copy is consistent with the identical recordings listed below. The animation videos, tables and script of the release are not converted.
-- The overlap and missing-value disclosures below are unchanged.
+- Source release: DR-NTU (Data) doi:10.21979/N9/PFHB88, version 1.3 (2020-06-01), CC BY-NC 4.0: 29 father-child dyad zip archives (e.g. FCS01V.zip; each holds a folder per dyad member, such as child and father subfolders, with a NIRx raw set and a Homer .nirs copy of the recording), plus 4 tables, 3 animation videos, an R script and a text file.
+- This copy: 29 father-child dyads (58 individuals: 29 fathers and 29 children), represented as 29 BIDS `sub-*` folders (one BIDS ID per dyad archive; see `participants.json`) and 115 SNIRF recordings (`sub-<NN>/nirs/sub-<NN>_task-nirs_run-<NN>_nirs.snirf`; 4 runs for 28 dyads and 3 runs for `sub-19`), raw CW amplitude, 40 channels (20 channels x 2 wavelengths), 7.8125 Hz. The animation videos, tables and script of the release are not converted.
+- The overlap and missing-value disclosures above are unchanged.
 
-## Licence and ethics status (2026-12-01)
+## Conversion
 
-- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Dyad-level BIDS organisation: each of the 29 BIDS IDs in `participants.tsv` (`sub-01`..`sub-17`, `sub-19`..`sub-23`, `sub-25`..`sub-30`, `sub-32`) corresponds to one father-child dyad archive from the pinned DR-NTU v1.3 release (`doi:10.21979/N9/PFHB88`), not a single individual.
+- Recording mapping and father/child role status: within each dyad archive of the pinned source release, each member's recording is shipped both as a NIRx raw set and as a Homer `.nirs` copy, which accounts for the 50 identical-signal run pairs (100 of 115 recordings) documented in `code/identical_recordings.tsv` (15 remaining runs are unpaired within this deposit). However, the BIDS run labels (`run-02`..`run-20`) and sidecars retained in this deposit do not preserve which dyad member (father vs child) or source format each run originated from. Rather than guessing, all 115 runs are catalogued in `code/recording_mapping.tsv` with their dyad ID, identical-signal pair group, and `member_role` explicitly marked `unresolved`.
+- Signal fidelity: raw CW amplitude values were converted to SNIRF without filtering, resampling, scaling, or NaN imputation.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0 (matching the CC BY-NC 4.0 licence stated on the pinned DR-NTU version 1.3 source record, doi:10.21979/N9/PFHB88).
 - Ethics approvals recorded in dataset_description.json: All procedures were abided by relevant guidelines and were approved by the Institutional Review Board of Nanyang Technological University (IRB NTU-IRB-2018-06-016). (exa_primary:https://doi.org/10.1101/2020.10.30.361592).
 
 ## At a glance
 
-- 29 participant(s); 115 SNIRF recording(s); task(s): nirs; device (sidecar): NIRx Medizintechnik GmbH NIRSport 8x8 Tandem; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
+- 29 father-child dyads (29 BIDS dyad IDs, one per dyad archive; 58 individuals total: 29 fathers and 29 children); 115 SNIRF recording(s) (father/child role explicitly marked `unresolved` in `code/recording_mapping.tsv`); task(s): nirs; device (sidecar): NIRx Medizintechnik GmbH NIRSport 8x8 Tandem; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion above).

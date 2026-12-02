@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject identifier corresponding to one father-child dyad archive in the pinned DR-NTU version 1.3 source release (doi:10.21979/N9/PFHB88), not a single individual. Across the 29 dyads there are 58 individuals (29 fathers and 29 children). Individual father vs child roles are not encoded in the BIDS subject or run labels and are explicitly labeled 'unresolved' in code/recording_mapping.tsv rather than guessed."
+  }
+}

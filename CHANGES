@@ -1,3 +1,10 @@
+1.0.5 2026-12-02
+  - README and participants.json: reconciled summary and Conversion sections to report 29 father-child dyads (58 individuals, one BIDS ID per dyad archive) consistently instead of calling the 29 dyad IDs participants.
+  - Added code/recording_mapping.tsv and code/README documenting all 115 runs by dyad ID and identical-signal pair group, with unresolved father/child roles explicitly labeled rather than guessed.
+  - README: removed contradictory unconfirmed-licence caveat and confirmed CC-BY-NC-4.0 matching DR-NTU version 1.3 (doi:10.21979/N9/PFHB88).
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.

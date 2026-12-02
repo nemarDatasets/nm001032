@@ -1,0 +1,5 @@
+# code/ auxiliary tables
+
+- `recording_mapping.tsv`: run-level inventory of all 115 SNIRF recordings across the 29 father-child dyads, linking each BIDS file to its dyad ID and identical-signal pair group, with `member_role` explicitly marked `unresolved` because the retained BIDS run labels and sidecars do not preserve which dyad member (father vs child) each run comes from.
+- `identical_recordings.tsv`: 50 groups (100 files) of identical time-series recordings within this deposit (consistent with each dyad member having both a NIRx raw set and a Homer `.nirs` copy in the pinned source archives).
+- `shared_recordings_nm000887.tsv`: 107 recordings whose time-series arrays match recordings in NEMAR dataset `nm000887` (separate upstream DR-NTU collection `10.21979/N9/35DNCW`).
