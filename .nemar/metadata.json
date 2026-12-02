@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parenting stress is associated with greater stimulus-oriented brain synchrony in father-child dyads",
-  "description": "A BIDS-formatted fNIRS hyperscanning dataset of 29 father-child dyads who co-viewed three one-minute animation excerpts (Brave, Peppa Pig, The Incredibles) while wearing prefrontal NIRSport montages. Fathers' parenting stress was assessed with the Parenting Stress Index-Short Form to examine its relation to stimulus-oriented inter-brain synchrony. The release contains 115 raw continuous-wave SNIRF recordings (40 channels, 7.8125 Hz) converted signal-identically from the DR-NTU source deposit.",
-  "methods_description": "Fathers and their young children watched three 1-min animation clips in pseudo-random order, with a 5-s fixation cross before the first clip and 10-s fixation crosses between clips. Both wore a NIRx NIRSport (20-channel prefrontal montage, 8 sources, 7 detectors; 760 and 850 nm; 7.81 Hz). Parenting stress was measured with the Parenting Stress Index-Short Form.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from 29 father-child dyads who co-viewed three one-minute animation clips while wearing prefrontal NIRSport montages. The dataset links fathers' parenting stress, measured with the Parenting Stress Index-Short Form, to stimulus-oriented inter-brain synchrony. It is a BIDS/SNIRF conversion of a DR-NTU release, comprising 115 raw continuous-wave amplitude recordings.",
+  "methods_description": "Fathers and children each wore a NIRx NIRSport (20-channel prefrontal montage, 8 sources, 7 detectors, 760 and 850 nm, 7.81 Hz) while co-viewing three 1-minute animation excerpts (Brave, Peppa Pig, The Incredibles) in pseudo-random order, with fixation crosses before and between clips. Raw CW amplitude data were converted to SNIRF without filtering, resampling or NaN imputation.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,7 +41,7 @@
       "term": "inter-brain synchrony"
     },
     {
-      "term": "naturalistic viewing"
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -81,9 +81,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7a6eb16b0ac0fa6f7c8e4818eb29d5f02aa139f8b0bf814df72fbcc09034cee7"
+  "source_hash": "379bb73daa3e1e98da6b67827eef22a1ec7dd5ec3644be60ca12c68bfd8e043f"
 }
