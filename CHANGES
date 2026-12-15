@@ -1,3 +1,6 @@
+1.0.6 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.5 2026-12-02
   - README and participants.json: reconciled summary and Conversion sections to report 29 father-child dyads (58 individuals, one BIDS ID per dyad archive) consistently instead of calling the 29 dyad IDs participants.
   - Added code/recording_mapping.tsv and code/README documenting all 115 runs by dyad ID and identical-signal pair group, with unresolved father/child roles explicitly labeled rather than guessed.
